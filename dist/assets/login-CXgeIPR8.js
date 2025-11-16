@@ -1,0 +1,1 @@
+import{j as e}from"./index-CpgMbij2.js";function s(){const t=()=>{localStorage.setItem("auth","true"),window.location.href="/users"};return e.jsxs("div",{className:"p-6",children:[e.jsx("h1",{className:"text-xl mb-4",children:"Login"}),e.jsx("button",{onClick:t,className:"px-4 py-2 bg-blue-500 text-white rounded",children:"Login"})]})}export{s as default};
