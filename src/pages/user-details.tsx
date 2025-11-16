@@ -6,7 +6,6 @@ import { motion } from "framer-motion";
 import { MapPin, Users, FolderGit2 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
-// ← استدعاء صورة GitHub المحلية
 import gitHubLogo from "@/assets/gitHub.png";
 
 export default function UserDetails() {

@@ -34,7 +34,6 @@ export default function Users() {
     text-gray-800
   "
     >
-      {/* 🧭 العنوان والبحث */}
       <motion.div
         className="w-full max-w-5xl bg-white/70 backdrop-blur-md border border-blue-100 shadow-sm rounded-2xl px-6 md:px-10 py-8 mb-8 text-center"
         initial={{ opacity: 0 }}
@@ -66,7 +65,6 @@ export default function Users() {
         </div>
       </motion.div>
 
-      {/* ⚙️ جدول المستخدمين */}
       <motion.div
         className="w-full max-w-5xl bg-white rounded-2xl border border-slate-100 shadow-md overflow-hidden"
         initial={{ opacity: 0 }}

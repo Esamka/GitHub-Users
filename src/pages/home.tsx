@@ -5,7 +5,6 @@ import { Link } from "@tanstack/react-router";
 import gitHubLogo from "@/assets/gitHub.png";
 
 export default function Home() {
-  // 🔒 منع السكروول
   useEffect(() => {
     document.body.style.overflow = "hidden";
     return () => {
@@ -15,7 +14,6 @@ export default function Home() {
 
   return (
     <div className="relative w-full h-[calc(100vh-64px)] flex items-center justify-center overflow-hidden bg-gradient-to-br from-sky-50 via-blue-50 to-indigo-100 text-gray-800">
-      {/* خلفيات */}
       <div className="absolute inset-0 pointer-events-none overflow-hidden">
         <motion.div
           className="absolute top-[-20%] left-[-20%] w-[800px] h-[800px] bg-sky-300/30 blur-[160px] rounded-full"
@@ -29,7 +27,6 @@ export default function Home() {
         />
       </div>
 
-      {/* المحتوى */}
       <motion.div
         initial={{ opacity: 0, y: 25 }}
         animate={{ opacity: 1, y: 0 }}

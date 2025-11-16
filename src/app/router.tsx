@@ -14,13 +14,13 @@ import { auth } from "@/lib/auth";
 import { redirect } from "@tanstack/react-router";
 import { Skeleton } from "@/components/ui/skeleton";
 
-// 💤 Lazy pages
+//  Lazy pages
 const Home = React.lazy(() => import("@/pages/home"));
 const Login = React.lazy(() => import("@/pages/login"));
 const Users = React.lazy(() => import("@/pages/users"));
 const UserDetails = React.lazy(() => import("@/pages/user-details"));
 
-// 🔒 Auth Guard
+//  Auth Guard
 const AuthGuard = () => {
   if (!auth.isAuthenticated()) throw redirect({ to: "/login" });
   return;
@@ -48,7 +48,7 @@ const loginRoute = createRoute({
 
 const usersRoute = createRoute({
   getParentRoute: () => rootRoute,
-  path: "users", // ✅ بدون "/"
+  path: "users",
   beforeLoad: AuthGuard,
   loader: usersLoader,
   component: Users,
@@ -61,28 +61,28 @@ const userDetailsRoute = createRoute({
   component: UserDetails,
 });
 
-// 🌲 Route Tree
+//  Route Tree
 const routeTree = rootRoute.addChildren([
   homeRoute,
   loginRoute,
   usersRoute,
-  userDetailsRoute, // ✅ نفس المستوى
+  userDetailsRoute, 
 ]);
 
-// 🚀 Router instance
+// Router instance
 export const router = createRouter({
   routeTree,
   defaultPreload: "intent",
 });
 
-// 🧩 Route type registration
+// Route type registration
 declare module "@tanstack/react-router" {
   interface Register {
     router: typeof router;
   }
 }
 
-// ⚡ App Router
+// App Router
 export function AppRouter() {
   return (
     <React.Suspense
